@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,roc_auc,threshold,tta
+HybridEfficientNetB0,0.8307692307692308,0.7885154061624651,0.7524509803921569,0.7670250896057347,0.8443627450980392,0.4,True
